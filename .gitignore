@@ -1,0 +1,6 @@
+node_modules/
+.env
+.gemini/
+brain/
+*.log
+.DS_Store

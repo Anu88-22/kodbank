@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodBank - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1>KodBank</h1>
+        <button id="logoutBtn" class="btn-logout">Logout</button>
+    </nav>
+
+    <div class="container dashboard-container">
+        <div class="welcome-section">
+            <h2 id="welcomeMsg">Welcome, User!</h2>
+        </div>
+
+        <div class="dashboard-grid">
+            <!-- Balance Card -->
+            <div class="card balance-card">
+                <h3>Your Balance</h3>
+                <div id="balanceDisplay" class="balance-amount">$0.00</div> <!-- Hidden initially -->
+                <button id="checkBalanceBtn" class="btn">Check Balance</button>
+            </div>
+
+            <!-- Transfer Card -->
+            <div class="card transfer-card">
+                <h3>Money Transfer</h3>
+                <form id="transferForm">
+                    <div class="input-group">
+                        <label for="receiverEmail">Receiver Email</label>
+                        <input type="email" id="receiverEmail" required placeholder="Enter receiver's email">
+                    </div>
+                    <div class="input-group">
+                        <label for="amount">Amount</label>
+                        <input type="number" id="amount" required placeholder="Enter amount to transfer">
+                    </div>
+                    <button type="submit" class="btn">Transfer Money</button>
+                </form>
+                <div id="transferMsg" class="message"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Chatbot -->
+    <button id="chatbotToggle" class="chatbot-toggle" title="Chat with KodBank Assistant">
+        <span class="chatbot-icon">💬</span>
+    </button>
+
+    <div id="chatbotPanel" class="chatbot-panel">
+        <div class="chatbot-header">
+            <div class="chatbot-header-info">
+                <span class="chatbot-status-dot"></span>
+                <h4>KodBank Assistant</h4>
+            </div>
+            <button id="chatbotClose" class="chatbot-close">&times;</button>
+        </div>
+        <div id="chatbotMessages" class="chatbot-messages">
+            <div class="chat-message bot-message">
+                <div class="message-bubble">Hi there! 👋 I'm your KodBank assistant. How can I help you today?</div>
+            </div>
+        </div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbotInput" placeholder="Type a message..." autocomplete="off">
+            <button id="chatbotSend" class="chatbot-send-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
